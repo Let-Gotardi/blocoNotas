@@ -1,0 +1,138 @@
+/* Importando fonte moderna */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+    --cor-fundo: linear-gradient(135deg, #e6f0fa, #cfdfff);
+    --cor-texto: #1c1c2b;
+    --cor-primaria: #0056b3; /* Azul forte */
+    --cor-secundaria: #002d62; /* Azul marinho */
+    --cor-fundo-container: #ffffff;
+    --cor-sombra: rgba(0, 0, 0, 0.15);
+    --cor-borda-input: #b0c4de;
+    --cor-botao: #0056b3;
+    --cor-botao-hover: #003f87;
+    --cor-danger: #e63946;
+    --cor-danger-hover: #b82e38;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+/* CONTAINER */
+.container {
+    background-color: var(--cor-fundo-container);
+    padding: 2rem 3rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px var(--cor-sombra);
+    max-width: 700px;
+    width: 100%;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ANIMAÇÃO SUAVE */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1 {
+    text-align: center;
+    color: var(--cor-secundaria);
+    margin-bottom: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.blocos {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.bloco {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+/* TEXTAREA */
+.nota {
+    width: 100%;
+    min-height: 130px;
+    padding: 1rem;
+    border: 2px solid var(--cor-borda-input);
+    border-radius: 10px;
+    background-color: #f9fbff;
+    font-size: 1rem;
+    resize: vertical;
+    color: var(--cor-texto);
+    transition: 0.3s;
+}
+.nota:focus {
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 8px rgba(0, 86, 179, 0.3);
+    outline: none;
+}
+
+.contador {
+    font-size: 0.9rem;
+    color: var(--cor-secundaria);
+    font-weight: 500;
+}
+
+/* BOTÕES */
+.btn {
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.exportar-btn {
+    background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+    width: 100%;
+    color: #fff;
+    margin-top: 1rem;
+    box-shadow: 0 5px 12px rgba(0, 45, 98, 0.3);
+}
+.exportar-btn:hover {
+    background: linear-gradient(135deg, var(--cor-secundaria), var(--cor-primaria));
+    transform: translateY(-2px);
+}
+
+.limpar-btn {
+    background: var(--cor-danger);
+    color: #fff;
+    width: fit-content;
+    box-shadow: 0 4px 10px rgba(184, 46, 56, 0.3);
+}
+.limpar-btn:hover {
+    background: var(--cor-danger-hover);
+    transform: scale(1.05);
+}
